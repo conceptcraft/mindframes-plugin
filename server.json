@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.conceptcraft/mindframes-presentations",
+  "title": "Mindframes Presentations",
+  "description": "Create, export and share designed, on-brand presentations. Hosted, with OAuth sign-in.",
+  "repository": {
+    "url": "https://github.com/conceptcraft/mindframes-plugin",
+    "source": "github"
+  },
+  "version": "1.3.1",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.mindframes.app/mcp/presentations"
+    }
+  ]
+}
